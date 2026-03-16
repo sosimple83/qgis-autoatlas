@@ -1,0 +1,20 @@
+# Python-Cache (wird von QGIS beim Ausführen erstellt)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Deine lokalen Test-Daten
+export_log.txt
+
+# QGIS-spezifische temporäre Dateien
+*.backup
+*.item
+
+# Betriebssystem-Müll
+Thumbs.db
+.DS_Store
+
+# IDE-Einstellungen (falls du Editoren wie VS Code nutzt)
+.vscode/
+.idea/
+*.swp
